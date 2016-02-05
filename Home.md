@@ -5,12 +5,10 @@ chickenParse is a set of classes and test classes to parse Twitter data in the f
 This is a Java project that uses the JUnit test framework.
 
 ## **Current issues:**
-    -Not connected or able to fetch actual data from Twitter.
-    -There is no implementation of these classes aside from the JUnit testing implementation.
-    -The TweetContainer class works but is not very useful
-
+    -Not connected or able to fetch actual data from Twitter.  
+    -There is no implementation of these classes aside from the JUnit testing implementation.  
+    -The TweetContainer class works but is not very useful.  
 ## **Classes:**
-
 ### Tweet:
 Constructor takes a string and parses it to separate out the @mentions, #hashtags and URLs into separate ArrayLists contained within the 'Tweet' object.
 
