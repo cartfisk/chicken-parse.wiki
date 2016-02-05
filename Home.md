@@ -14,7 +14,7 @@ Constructor takes a string and parses it to separate out the @mentions, #hashtag
 
 ### TweetContainer:
 Right now, a glorified ArrayList. Currently has methods to return all @mentions, #hashtags or URLs within a given instance of TweetContainer. As this project progresses, there will be more useful functionality added to this class such as:
-    -Return all Tweets containing a specific @mention/#hashtag/URL
-    -Return T/F on whether or not a TweetContainer contains one or more Tweets with a specific @mention/#hashtag/URL.
-    -Return number of tweets that contain a specific @mention/#hashtag/URL.
-    -Return number of tweets containing any @mention/#hashtag/URL.
+    -Return all Tweets containing a specific @mention/#hashtag/URL.  
+    -Return T/F on whether or not a TweetContainer contains one or more Tweets with a specific @mention/#hashtag/URL.  
+    -Return number of tweets that contain a specific @mention/#hashtag/URL.  
+    -Return number of tweets containing any @mention/#hashtag/URL.  
