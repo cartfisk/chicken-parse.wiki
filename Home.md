@@ -2,6 +2,7 @@ Welcome to the chickenParse wiki!
 
 This project is currently under development.
 chickenParse is a set of classes and test classes to parse Twitter data in the form of strings.
+This is a Java project that uses the JUnit test framework.
 
 Current issues:
     -Not connected or able to fetch actual data from Twitter.
